@@ -17,7 +17,7 @@ window.SKILLS = [
       { name: "Amazon EC2", short: "EC2", file: "aws-ec2.svg", top: true },
       { name: "Amazon VPC", short: "VPC", file: "aws-vpc.svg" },
       { name: "Amazon S3", short: "S3", file: "aws-s3.svg" },
-      { name: "Amazon RDS", short: "RDS", file: "aws-rds.svg" },
+      { name: "Amazon RDS / Aurora", short: "RDS", file: "aws-rds.svg" },
       { name: "AWS IAM", short: "IAM", file: "aws-iam.svg" },
       { name: "AWS Lambda", short: "λ", file: "aws-lambda.svg" },
       { name: "Amazon EKS", short: "EKS", file: "aws-eks.svg", top: true },
@@ -37,7 +37,7 @@ window.SKILLS = [
     ]
   },
   {
-    group: "Azure",
+    group: "Azure (personal projects)",
     tone: "azure",
     items: [
       { name: "Virtual Machines", short: "VM", file: "azure-vm.svg" },
@@ -71,7 +71,8 @@ window.SKILLS = [
     group: "Infrastructure as code",
     tone: "git",
     items: [
-      { name: "Terraform", icon: "terraform", top: true }
+      { name: "Terraform", icon: "terraform", top: true },
+      { name: "Ansible", icon: "ansible", top: true }
     ]
   },
   {
@@ -82,6 +83,7 @@ window.SKILLS = [
       { name: "Docker Compose", icon: "docker" },
       { name: "Kubernetes", icon: "kubernetes", top: true },
       { name: "Helm", icon: "helm" },
+      { name: "Traefik", icon: "traefikproxy" },
       { name: "ingress-nginx", icon: "nginx" },
       { name: "cert-manager", short: "CM", file: "cert-manager.svg" },
       { name: "Sealed Secrets", short: "SS", file: "sealed-secrets.svg" }
@@ -93,10 +95,11 @@ window.SKILLS = [
     items: [
       { name: "Prometheus", icon: "prometheus", top: true },
       { name: "Grafana", icon: "grafana", top: true },
+      { name: "Loki", short: "LK", icon: "grafana" },
+      { name: "Grafana Alloy", short: "AL", icon: "grafana" },
       { name: "ELK Stack", icon: "elasticstack" },
       { name: "EFK Stack", icon: "fluentd" },
       { name: "CloudWatch", short: "CW", file: "aws-cloudwatch.svg" },
-      { name: "Azure Monitor", short: "MON", file: "azure-monitor.svg" },
       { name: "Sentry", icon: "sentry" },
       { name: "StatusCake", short: "SC", file: "statuscake.webp" }
     ]
@@ -128,6 +131,9 @@ window.SKILLS = [
       { name: "AWS Client VPN", short: "VPN", file: "aws-client-vpn.svg" },
       { name: "WAF", short: "WAF", generic: "shield-check" },
       { name: "Backup and DR", short: "DR", generic: "database-backup" },
+      { name: "SonarQube", short: "SQ", icon: "sonarqubeserver" },
+      { name: "Trivy", short: "TV", icon: "trivy" },
+      { name: "OpenGrep", short: "OG", generic: "scan-search" },
       { name: "Aikido Security", short: "AK", file: "aikido.svg" }
     ]
   },
@@ -137,6 +143,7 @@ window.SKILLS = [
     items: [
       { name: "MySQL", icon: "mysql" },
       { name: "MongoDB", icon: "mongodb" },
+      { name: "Redis", icon: "redis" },
       { name: "RabbitMQ", icon: "rabbitmq" },
       { name: "Apache Solr", icon: "apachesolr" },
       { name: "JasperReports", short: "JR", file: "jasperreports.png" }
